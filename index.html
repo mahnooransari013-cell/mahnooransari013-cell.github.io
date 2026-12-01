@@ -1,100 +1,397 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahnoor Ansari | Developer Portfolio</title>
+
+    <meta name="description"
+          content="Mahnoor Ansari's portfolio. Software Engineering student interested in web development, WordPress, and SEO.">
+
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
-            font-family: Arial;
-            background: #f4f4f4;
-            text-align: center;
-            padding: 50px;
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 0;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 70px 0;
+        }
+
+        .tag {
+            color: #a78bfa;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
         }
 
         h1 {
-            color: #333;
+            font-size: clamp(38px, 7vw, 70px);
+            line-height: 1.15;
+            margin: 20px 0;
         }
 
-        p {
-            color: #555;
+        .highlight {
+            color: #a78bfa;
         }
 
-        .box {
-            background: white;
+        .hero p {
+            max-width: 650px;
+            color: #9ca3af;
+            font-size: 18px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 22px;
+            border-radius: 8px;
+            background: #8b5cf6;
+            color: white;
+            font-weight: bold;
+        }
+
+        .btn-outline {
+            border: 1px solid #6b7280;
+            background: transparent;
+        }
+
+        section {
+            padding: 75px 0;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .section-title span {
+            color: #a78bfa;
+        }
+
+        .about-text {
+            color: #9ca3af;
+            max-width: 750px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #182235;
+            border: 1px solid #29364d;
+            padding: 10px 18px;
+            border-radius: 8px;
+            color: #c4b5fd;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(260px, 1fr)
+            );
+            gap: 22px;
+        }
+
+        .project-card {
+            background: #111b2e;
+            border: 1px solid #26344b;
             padding: 25px;
-            border-radius: 12px;
-            max-width: 600px;
-            margin: auto;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #8b5cf6;
+        }
+
+        .project-card h3 {
+            margin-bottom: 12px;
+            color: #c4b5fd;
+        }
+
+        .project-card p {
+            color: #9ca3af;
+            margin-bottom: 15px;
+        }
+
+        .project-card small {
+            color: #a78bfa;
+        }
+
+        .contact-box {
+            background: #111b2e;
+            padding: 35px;
+            border-radius: 14px;
+            border: 1px solid #26344b;
+        }
+
+        .contact-box p {
+            color: #9ca3af;
+            margin: 12px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #26344b;
+            color: #6b7280;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav ul {
+                gap: 14px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 60vh;
+            }
         }
     </style>
 </head>
 
 <body>
-    <div class="box">
-        <h1>Hi, I'm Mahnoor Ansari</h1>
 
-        <p>Software Engineering Student</p>
+    <div class="container">
 
-        <h2>About Me</h2>
-        <p>
-            I am learning web development,
-            WordPress, and SEO.
-        </p>
+        <nav>
+            <a href="#" class="logo">Mahnoor.</a>
 
-        <h2>My Skills</h2>
-        <p>## Technical Skills
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
 
-**Web Development**
-- WordPress Website Development
-- HTML5
-- CSS3
-- Responsive Web Design (basic)
+        <header class="hero">
+            <span class="tag">Software Engineering Student</span>
 
-**Search Engine Optimization (SEO)**
-- SEO Fundamentals
-- Keyword Research
-- Search Intent Analysis
-- On-Page SEO
-- Technical SEO Fundamentals
-- Google Search Console
-- Website SEO Auditing (basic)
+            <h1>
+                Hi, I'm <span class="highlight">Mahnoor Ansari.</span>
+            </h1>
 
-**Programming & Development**
-- C# (academic learning)
-- Dart / Flutter (academic learning)
-- SQL / MySQL (academic learning)
+            <p>
+                Aspiring Web Developer interested in building
+                useful digital experiences through web
+                development, WordPress, and SEO.
+                Currently learning, creating, and growing
+                through practical projects.
+            </p>
 
-**Tools**
-- GitHub (beginner)
-- XAMPP
-- Visual Studio Code
-- Microsoft Office</p>
+            <div class="buttons">
+                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+            </div>
+        </header>
 
-        <h2>### RSMkonnect – Women's Services & Business Marketplace
+        <section id="about">
+            <h2 class="section-title">
+                About <span>Me</span>
+            </h2>
 
-**Project Type:** Final Year Project (Proposed)
+            <p class="about-text">
+                I am a BS Software Engineering student
+                passionate about web development and
+                technology. I have experience creating
+                websites with WordPress and have explored
+                SEO fundamentals. I enjoy learning new
+                tools, solving problems, and applying
+                my knowledge through academic and
+                practical projects.
+            </p>
+        </section>
 
-**Description:**
-RSMkonnect is a proposed web-based platform designed to connect customers with women-owned businesses in Multan. The platform aims to provide a convenient way to discover local services, book appointments, and purchase products online.
+        <section id="skills">
+            <h2 class="section-title">
+                My <span>Skills</span>
+            </h2>
 
-**Planned Features:**
-- Customer registration and login
-- Search and filter local services
-- Appointment booking
-- Online product ordering
-- Seller registration and business management
-- Product and service management
-- Admin approval and moderation
+            <div class="skills">
+                <span class="skill">WordPress</span>
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">SEO Fundamentals</span>
+                <span class="skill">Keyword Research</span>
+                <span class="skill">On-Page SEO</span>
+                <span class="skill">GitHub</span>
+                <span class="skill">Responsive Design</span>
+            </div>
+        </section>
 
-**Proposed Technologies:**
-React, Bootstrap, ASP.NET Core Web API, C#, MySQL, and Entity Framework Core.
+        <section id="projects">
+            <h2 class="section-title">
+                Featured <span>Projects</span>
+            </h2>
 
-**Project Goal:**
-To support women entrepreneurs by providing a digital platform for promoting their services and products.</h2>
-        <p>My Website Project</p>
+            <div class="projects">
 
-        <h2>Contact:0308-1992020</h2>
-        <p>Email: mahnooransari013@email.com</p>
+                <div class="project-card">
+                    <h3>WordPress Website</h3>
+
+                    <p>
+                        A website created using WordPress.
+                        Add your actual website details,
+                        screenshots, and live link here.
+                    </p>
+
+                    <small>WordPress · Website Development</small>
+                </div>
+
+                <div class="project-card">
+                    <h3>RSMkonnect</h3>
+
+                    <p>
+                        Proposed final year project focused
+                        on connecting customers with
+                        women-owned businesses and services.
+                    </p>
+
+                    <small>Academic Project · Proposed</small>
+                </div>
+
+                <div class="project-card">
+                    <h3>Academic Projects</h3>
+
+                    <p>
+                        Add your completed university
+                        projects here with their purpose,
+                        technologies, and your contribution.
+                    </p>
+
+                    <small>Software Engineering</small>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2 class="section-title">
+                My <span>Experience</span>
+            </h2>
+
+            <div class="project-card">
+                <h3>Web Development Intern</h3>
+
+                <p>
+                    Prime Information Technology,
+                    Multan. Add the real tasks and
+                    technologies you worked with
+                    during your internship.
+                </p>
+
+                <small>Internship Experience</small>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">
+                Let's <span>Connect</span>
+            </h2>
+
+            <div class="contact-box">
+                <p>
+                    Interested in my work or want to
+                    connect? Feel free to reach out.
+                </p>
+
+                <p>
+                    Email: YOUR_EMAIL_HERE
+                </p>
+
+                <p>
+                    LinkedIn:
+                    <a href="YOUR_LINKEDIN_URL">
+                        Visit my profile
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/mahnooransari013-cell">
+                        View my GitHub
+                    </a>
+                </p>
+            </div>
+        </section>
+
     </div>
+
+    <footer>
+        © 2026 Mahnoor Ansari · Built with HTML & CSS
+    </footer>
+
 </body>
 </html>
+
